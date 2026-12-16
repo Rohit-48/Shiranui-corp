@@ -25,7 +25,7 @@ const caveat = Caveat({
 
 const instrumentSerif = Instrument_Serif({
   variable: "--font-instrument-serif",
-  subsets: ["latin", "latin-ext"], // latin-ext has the dotless ı used by the wordmark
+  subsets: ["latin"],
   weight: "400",
   style: ["normal", "italic"],
 });

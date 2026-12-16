@@ -162,13 +162,7 @@
   mask: linear-gradient(90deg, transparent 0 2px, #000 2px calc(100% - 2px), transparent 0);
 }
 
-/* Logo lights */
-@keyframes flicker {
-  0%, 100% { opacity: 1; scale: 1; }
-  42% { opacity: 0.55; scale: 0.8; }
-  48% { opacity: 1; scale: 1.1; }
-  70% { opacity: 0.8; scale: 0.95; }
-}
+/* Logo */
 @keyframes glow {
   0%, 100% { opacity: 1; }
   50% { opacity: 0.8; }
