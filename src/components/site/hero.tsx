@@ -28,12 +28,12 @@ export function Hero() {
         className="absolute inset-0 -z-10"
       >
         <Image
-          src="/images/hero-landscape.webp"
+          src="/images/hero-solarpunk.webp"
           alt=""
           fill
           preload
           sizes="100vw"
-          className="object-cover object-[70%_center]"
+          className="object-cover object-[62%_center]"
         />
       </motion.div>
       {/* paper wash: keeps the text side readable and fades into the page */}
@@ -41,7 +41,7 @@ export function Hero() {
         aria-hidden
         className="absolute inset-0 -z-10 bg-[linear-gradient(90deg,color-mix(in_oklab,var(--paper)_88%,transparent)_0%,color-mix(in_oklab,var(--paper)_60%,transparent)_38%,transparent_62%)] max-lg:bg-[linear-gradient(180deg,color-mix(in_oklab,var(--paper)_55%,transparent)_0%,color-mix(in_oklab,var(--paper)_72%,transparent)_60%)]"
       />
-      <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-gradient-to-b from-transparent to-paper" />
+      <div aria-hidden className="absolute inset-x-0 bottom-0 -z-10 h-56 bg-gradient-to-b from-transparent via-paper/80 via-60% to-paper" />
       <div aria-hidden className="absolute inset-x-0 top-0 -z-10 h-32 bg-gradient-to-b from-paper to-transparent" />
 
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:min-h-[600px] lg:grid-cols-[1.15fr_1fr]">
