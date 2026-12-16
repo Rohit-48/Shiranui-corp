@@ -36,7 +36,7 @@ export function Roadmap() {
   return (
     <section id="roadmap" className="mx-auto max-w-6xl px-6 py-28 sm:py-36">
       <Reveal className="mb-16 max-w-2xl">
-        <p className="mb-5 font-mono text-[11px] tracking-[0.2em] text-muted-foreground uppercase">
+        <p className="mb-5 font-mono text-xs tracking-[0.2em] text-muted-foreground uppercase">
           ( 04 ) Roadmap
         </p>
         <h2 className="font-serif text-[clamp(2.5rem,5vw,4rem)] leading-[1] tracking-tight">

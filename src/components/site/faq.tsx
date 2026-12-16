@@ -34,7 +34,7 @@ export function Faq() {
     <section id="faq" className="border-t border-border">
       <div className="mx-auto grid max-w-6xl gap-12 px-6 py-28 sm:py-36 lg:grid-cols-[1fr_1.4fr]">
         <Reveal>
-          <p className="mb-5 font-mono text-[11px] tracking-[0.2em] text-muted-foreground uppercase">
+          <p className="mb-5 font-mono text-xs tracking-[0.2em] text-muted-foreground uppercase">
             ( 05 ) Questions
           </p>
           <h2 className="font-serif text-[clamp(2.5rem,5vw,4rem)] leading-[1] tracking-tight">

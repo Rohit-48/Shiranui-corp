@@ -6,13 +6,16 @@ import { buttonVariants } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 import { TextRotate } from "@/components/fx/text-rotate";
 import { Magnetic } from "@/components/fx/magnetic";
-import { Sun } from "./sun";
+import { SunPrint } from "./sun-print";
+import { Star, Sticker } from "@/components/zine/sticker";
+import { useRef } from "react";
 
 const ease = [0.22, 1, 0.36, 1] as const;
 
 export function Hero() {
+  const ref = useRef<HTMLElement>(null);
   return (
-    <section id="top" className="relative overflow-hidden pt-28 pb-16 sm:pt-36 lg:pb-24">
+    <section ref={ref} id="top" className="relative overflow-hidden pt-28 pb-16 sm:pt-36 lg:pb-24">
       <div className="mx-auto grid max-w-6xl items-center gap-12 px-6 lg:grid-cols-[1.15fr_1fr]">
         <div>
           <motion.div
@@ -100,9 +103,20 @@ export function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1.4, delay: 0.2 }}
-          className="flex justify-center lg:justify-end"
+          className="relative flex justify-center lg:justify-end"
         >
-          <Sun />
+          <SunPrint />
+          <Sticker bounds={ref} rotate={-8} label="Note" className="top-[4%] -right-3 lg:right-[-1.5rem]">
+            <p className="rounded-sm bg-[#fffdf7] px-3 py-1.5 font-hand text-[22px] leading-none text-ink shadow-[0_6px_16px_-8px_rgb(0_0_0/0.35)]">
+              made with sunlight <Star className="inline size-4 align-[-2px]" color="var(--blossom)" />
+            </p>
+          </Sticker>
+          <Sticker bounds={ref} rotate={14} className="top-[20%] -right-5">
+            <Star className="size-7" color="var(--blossom)" />
+          </Sticker>
+          <Sticker bounds={ref} rotate={-6} className="top-[27%] -right-1">
+            <Star className="size-4" color="oklch(0.85 0.01 250)" />
+          </Sticker>
         </motion.div>
       </div>
 

@@ -31,7 +31,7 @@ export function Join() {
 
         <div className="relative mx-auto max-w-3xl px-6 pt-24 pb-56 text-center sm:pt-32">
           <Reveal>
-            <p className="mb-6 font-mono text-[11px] tracking-[0.2em] text-paper/60 uppercase">
+            <p className="mb-6 font-mono text-xs tracking-[0.2em] text-paper/60 uppercase">
               ( 06 ) The first circle
             </p>
             <h2 className="font-serif text-[clamp(2.75rem,6.5vw,5.5rem)] leading-[0.95] tracking-tight">

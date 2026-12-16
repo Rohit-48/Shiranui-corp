@@ -7,14 +7,14 @@ export function Manifesto() {
   return (
     <section id="manifesto" className="bg-ink text-paper">
       <div className="mx-auto max-w-6xl px-6 py-28 sm:py-40">
-        <p className="mb-10 font-mono text-[11px] tracking-[0.2em] text-paper/50 uppercase">
+        <p className="mb-10 font-mono text-xs tracking-[0.2em] text-paper/50 uppercase">
           ( 01 ) Manifesto
         </p>
         <ScrollText
           text={TEXT}
           className="max-w-5xl text-[clamp(1.75rem,4vw,3.25rem)] leading-[1.15] tracking-tight"
         />
-        <p className="mt-14 font-mono text-[11px] tracking-[0.2em] text-paper/50 uppercase">
+        <p className="mt-14 font-mono text-xs tracking-[0.2em] text-paper/50 uppercase">
           — The Shiranui founding circle
         </p>
       </div>

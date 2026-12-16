@@ -29,7 +29,7 @@ export function Principles() {
       <div className="mx-auto grid max-w-6xl gap-14 px-6 py-28 sm:py-36 lg:grid-cols-[1fr_1.4fr]">
         <div className="lg:sticky lg:top-28 lg:self-start">
           <Reveal>
-            <p className="mb-5 font-mono text-[11px] tracking-[0.2em] text-muted-foreground uppercase">
+            <p className="mb-5 font-mono text-xs tracking-[0.2em] text-muted-foreground uppercase">
               ( 03 ) Principles
             </p>
             <h2 className="font-serif text-[clamp(2.5rem,5vw,4rem)] leading-[1] tracking-tight">
