@@ -18,7 +18,7 @@ export const COMPANY_LINKS = [
 
 /** Everything the search box can find. */
 export const SEARCH_INDEX: SearchEntry[] = [
-  { href: "/research", title: "All research", group: "Research", description: "Four open research tracks." },
+  { href: "/research", title: "All research", group: "Research", description: "Five open research tracks." },
   ...WORK.map((w) => ({
     href: `/research/${w.slug}`,
     title: w.title,
@@ -39,7 +39,7 @@ export const SEARCH_INDEX: SearchEntry[] = [
 export function searchSite(query: string) {
   const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
   if (!terms.length) {
-    // Suggestions: the four research tracks and the two newest articles.
+    // Suggestions: the research tracks and the two newest articles.
     const research = SEARCH_INDEX.filter((e) => e.group === "Research").slice(1);
     const articles = SEARCH_INDEX.filter((e) => e.group === "Articles").slice(1, 3);
     return [...research, ...articles];

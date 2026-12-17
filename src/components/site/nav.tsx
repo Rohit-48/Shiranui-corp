@@ -26,7 +26,7 @@ const pill =
 const iconPill =
   "inline-flex size-10 items-center justify-center rounded-xl border border-border/80 bg-paper-2/70 text-ink/80 transition-colors hover:bg-paper-2 hover:text-ink focus-visible:ring-3 focus-visible:ring-ring/40 focus-visible:outline-none";
 
-const TONE_DOT = { sun: "bg-sun", moss: "bg-moss", sea: "bg-sea", ink: "bg-ink" } as const;
+const TONE_DOT = { sun: "bg-sun", moss: "bg-moss", sea: "bg-sea", ink: "bg-ink", dusk: "bg-[oklch(0.47_0.11_285)]" } as const;
 
 export function Nav() {
   const { scrollY } = useScroll();
@@ -72,7 +72,7 @@ export function Nav() {
                 <NavigationMenuContent>
                   <Panel
                     title="Research"
-                    blurb="Four open research tracks. Concepts today, products tomorrow."
+                    blurb="Five open research tracks, from balconies to the scale of a star."
                     all={{ href: "/research", label: "All research" }}
                   >
                     {WORK.map((w) => (

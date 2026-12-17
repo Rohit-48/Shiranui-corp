@@ -6,6 +6,7 @@ import { ArrowUpRight } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import { Reveal } from "@/components/fx/reveal";
 import { WORK, type WorkItem } from "@/lib/work";
+import { cn } from "@/lib/utils";
 import { Folder } from "./folder";
 
 export function Work() {
@@ -17,7 +18,7 @@ export function Work() {
             ( 02 ) What we make
           </p>
           <h2 className="font-serif text-[clamp(2.5rem,5vw,4rem)] leading-[1] tracking-tight">
-            Four folders of <em className="text-moss">ideas.</em>
+            Five folders of <em className="text-moss">ideas.</em>
           </h2>
         </Reveal>
         <Reveal delay={0.1}>
@@ -33,12 +34,20 @@ export function Work() {
   );
 }
 
-/** The four research folders, each linking to its own page. */
+/** The research folders, each linking to its own page (3 + 2 on wide screens). */
 export function WorkGrid() {
   return (
-    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+    <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-6">
       {WORK.map((item, i) => (
-        <Reveal key={item.slug} delay={i * 0.08} className="h-full">
+        <Reveal
+          key={item.slug}
+          delay={i * 0.08}
+          className={cn(
+            "h-full lg:col-span-2",
+            i >= 3 && "lg:col-span-3",
+            i === WORK.length - 1 && WORK.length % 2 === 1 && "sm:col-span-2 lg:col-span-3",
+          )}
+        >
           <Card item={item} />
         </Reveal>
       ))}

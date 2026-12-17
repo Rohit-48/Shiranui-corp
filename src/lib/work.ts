@@ -1,5 +1,5 @@
-export type FolderTone = "sun" | "moss" | "sea" | "ink";
-export type WorkIcon = "sun" | "leaf" | "wrench" | "code";
+export type FolderTone = "sun" | "moss" | "sea" | "ink" | "dusk";
+export type WorkIcon = "sun" | "leaf" | "wrench" | "code" | "orbit";
 
 export type WorkItem = {
   slug: string;
@@ -19,7 +19,7 @@ export type WorkItem = {
   questions: string[];
 };
 
-/** The four research tracks — one folder, one page each. */
+/** The five research tracks — one folder, one page each. */
 export const WORK: WorkItem[] = [
   {
     slug: "solar-micro-grids",
@@ -143,6 +143,37 @@ export const WORK: WorkItem[] = [
     questions: [
       "What is the smallest useful thing we could ship first?",
       "Which old devices do people actually have in a drawer?",
+    ],
+  },
+  {
+    slug: "dyson-sphere",
+    n: "05",
+    title: "Dyson sphere",
+    tagline: "Thinking at the scale of a star.",
+    body: "A long-horizon thought experiment: what would it take to gather a star’s light, and what does that teach us about solar here on Earth?",
+    meta: "1 sketch · long horizon",
+    tags: ["Energy", "Space", "Speculative"],
+    icon: "orbit",
+    tone: "dusk",
+    glyph: "D",
+    sheets: ["swarm-notes.md", "orbits.svg"],
+    idea: [
+      "In 1960 the physicist Freeman Dyson pointed out that a civilisation’s energy use might keep growing until it was collecting a large share of its star’s output. He suggested looking for the waste heat such structures would give off, glowing in the infrared.",
+      "We will not build one. A solid shell around the Sun is not physically workable: it would be unstable and need more material than a whole planet. The idea that holds up better is a swarm: many separate solar collectors, each on its own orbit. We treat it as a lens. Thinking at the scale of a star makes us sharper about the small, real systems we do want to build: how light is collected, stored, shared and turned into heat in the end.",
+    ],
+    exploring: [
+      { title: "Swarm, not shell", body: "Why countless independent collectors make more sense than one structure, and how the same “many small parts” idea shapes our street-scale micro-grids." },
+      { title: "Power from orbit", body: "Following real space-based solar research, from collecting sunlight above the clouds to beaming power down as microwaves, with honest notes on cost and efficiency." },
+      { title: "The waste-heat lesson", body: "Every watt we use ends up as heat. Dyson’s infrared signature is a reminder that efficiency, not just more supply, is the real frontier." },
+    ],
+    bench: [
+      "Earth intercepts roughly 170,000 TW of sunlight; people use about 20 TW",
+      "the Sun puts out about 3.8 × 10²⁶ W: we wrote it on the whiteboard and just stared",
+      "sketched a swarm as balcony kits in orbit (it did not survive review)",
+    ],
+    questions: [
+      "What is the smallest real experiment a tiny studio could run on space-based solar?",
+      "How do we talk about far-future ideas without promising things we can’t build?",
     ],
   },
 ];

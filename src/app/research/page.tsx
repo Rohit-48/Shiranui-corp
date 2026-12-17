@@ -7,7 +7,7 @@ import { ARTICLES } from "@/lib/articles";
 
 export const metadata: Metadata = {
   title: "Research — Shiranui Corp",
-  description: "Four open research tracks: solar micro-grids, living architecture, repairable objects and gentle software.",
+  description: "Five open research tracks: solar micro-grids, living architecture, repairable objects, gentle software and the Dyson sphere.",
 };
 
 const METHOD = [
@@ -30,7 +30,7 @@ export default function ResearchPage() {
           </>
         }
       >
-        Shiranui has four research tracks. Each one is a concept today: we
+        Shiranui has five research tracks. Each one is a concept today: we
         share what we’re learning while we figure out what to build.
       </PageHeader>
 

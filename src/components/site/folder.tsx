@@ -1,11 +1,11 @@
 "use client";
 
 import { motion } from "motion/react";
-import { Code2, Leaf, SunMedium, Wrench } from "lucide-react";
+import { Code2, Leaf, Orbit, SunMedium, Wrench } from "lucide-react";
 import { cn } from "@/lib/utils";
 import type { FolderTone, WorkIcon } from "@/lib/work";
 
-const ICONS = { sun: SunMedium, leaf: Leaf, wrench: Wrench, code: Code2 } as const;
+const ICONS = { sun: SunMedium, leaf: Leaf, wrench: Wrench, code: Code2, orbit: Orbit } as const;
 
 const TONES: Record<FolderTone, { back: string; front: string; glyph: string; chip: string }> = {
   sun: {
@@ -31,6 +31,12 @@ const TONES: Record<FolderTone, { back: string; front: string; glyph: string; ch
     front: "linear-gradient(180deg, oklch(0.5 0.02 160 / 0.72), oklch(0.3 0.02 160 / 0.9))",
     glyph: "oklch(0.95 0.01 95 / 0.5)",
     chip: "bg-white/20 text-paper",
+  },
+  dusk: {
+    back: "oklch(0.36 0.09 290)",
+    front: "linear-gradient(180deg, oklch(0.7 0.09 300 / 0.88), oklch(0.47 0.11 285 / 0.95))",
+    glyph: "oklch(0.95 0.04 300 / 0.6)",
+    chip: "bg-white/30 text-paper",
   },
 };
 
